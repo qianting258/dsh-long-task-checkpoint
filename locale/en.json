@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Long-task checkpoints",
+    "description": "Save minimal structured checkpoints for long tasks, resume from the smallest next step, and block duplicated side effects.",
+    "detail": "docs/DETAIL.md"
+  }
+}
